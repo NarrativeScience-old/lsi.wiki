@@ -16,7 +16,7 @@
   1. **Fork, Clone, Configure Remotes, Install Dependencies**
     - Fork https://github.com/NarrativeScience/lsi to your github account.
     - Clone your fork of the repo from Terminal: 
-        ``git clone https://github.com/<your-username>/lsi``
+        <pre><code>``git clone https://github.com/<your-username>/lsi``</code></pre>
     - Navigate to the newly cloned directory: ``cd lsi``
     - Add a reference to the original repo as a remote called "upstream":
     git remote add upstream https://github.com/NarrativeScience/lsi
