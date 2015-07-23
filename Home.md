@@ -19,7 +19,7 @@
         <pre><code>``git clone https://github.com/<your-username>/lsi``</code></pre>
     - Navigate to the newly cloned directory: ``cd lsi``
     - Add a reference to the original repo as a remote called "upstream":
-    git remote add upstream https://github.com/NarrativeScience/lsi
+        <pre><code>git remote add upstream https://github.com/NarrativeScience/lsi</code></pre>
     - Install Dependencies: 
     ``virtualenv venv``
     ``source venv/bin/activate``
