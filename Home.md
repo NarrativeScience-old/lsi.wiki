@@ -1,4 +1,5 @@
 # Contributors
+This git workflow description was forked from https://github.com/therewasaguy/p5con. Thanks @therewasaguy!
 
 ## Ways to Contribute
   - Discussion --> [Issues](https://github.com/NarrativeScience/lsi/issues)
