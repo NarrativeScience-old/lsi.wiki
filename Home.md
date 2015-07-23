@@ -20,11 +20,12 @@
     - Navigate to the newly cloned directory: ``cd lsi``
     - Add a reference to the original repo as a remote called "upstream":
         <pre><code>git remote add upstream https://github.com/NarrativeScience/lsi</code></pre>
-    - Install Dependencies: 
+    - Install Dependencies:
+        <pre><code>
     ``virtualenv venv``
     ``source venv/bin/activate``
     ``pip install -r requirements.txt``
-    ``python setup.py develop``
+    ``python setup.py develop``</code></pre>
   2. **Get Latest Changes**
     - If you cloned a while ago, get the latest changes from upstream:
       - ``git checkout master`` --> switch to your "master" branch
